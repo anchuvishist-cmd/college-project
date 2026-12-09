@@ -1,0 +1,77 @@
+
+
+{% extends "base.html" %}
+
+{% block title %}Skill Gap Analysis{% endblock %}
+
+{% block content %}
+
+\<style> .skill-container {     max-width: 1000px;     margin: 35px auto;     padding: 25px;     font-family: Arial, sans-serif; }  .skill-container h1 {     color: #172554;     font-size: 32px; }  .subtitle {     color: #64748b;     margin-bottom: 30px; }  .skill-card {     background: #ffffff;     padding: 25px;     border-radius: 15px;     border: 1px solid #e2e8f0;     box-shadow: 0 4px 15px rgba(0,0,0,0.07);     margin-bottom: 25px; }  .skill-card h2 {     color: #1e3a8a;     margin-bottom: 20px; }  .skill-list {     display: grid;     grid-template-columns: repeat(2, 1fr);     gap: 20px; }  .skill-box {     background: #f8fafc;     padding: 20px;     border-radius: 12px;     border: 1px solid #e2e8f0; }  .skill-box h3 {     color: #1e3a8a;     margin-bottom: 10px; }  .skill-box p {     color: #64748b;     line-height: 1.6; }  .skill-status {     display: inline-block;     margin-top: 10px;     padding: 6px 12px;     background: #fef3c7;     color: #92400e;     border-radius: 20px;     font-size: 12px;     font-weight: bold; }  .skill-btn {     display: inline-block;     background: #1d4ed8;     color: white;     text-decoration: none;     padding: 12px 25px;     border-radius: 8px;     margin-top: 15px;     font-weight: bold; }  .skill-btn\:hover {     background: #0891b2; }  @media(max-width: 650px) {     .skill-list {         grid-template-columns: 1fr;     } } \</style>
+
+\<div class="skill-container">
+
+```
+<h1>Skill Gap Analysis</h1>
+
+<p class="subtitle">
+    Identify your missing skills and improve your career opportunities.
+</p>
+
+<div class="skill-card">
+
+    <h2>Skills Required for Placement</h2>
+
+    <div class="skill-list">
+
+        <div class="skill-box">
+            <h3>🐍 Python Programming</h3>
+            <p>Learn Python basics, functions, loops and problem solving.</p>
+            <span class="skill-status">Needs Improvement</span>
+        </div>
+
+        <div class="skill-box">
+            <h3>🗄️ SQL & Database</h3>
+            <p>Learn SQL queries, joins and database management.</p>
+            <span class="skill-status">Needs Improvement</span>
+        </div>
+
+        <div class="skill-box">
+            <h3>🤖 Machine Learning</h3>
+            <p>Understand ML algorithms, model training and prediction.</p>
+            <span class="skill-status">Needs Improvement</span>
+        </div>
+
+        <div class="skill-box">
+            <h3>🌐 Web Development</h3>
+            <p>Improve HTML, CSS, JavaScript and Flask development.</p>
+            <span class="skill-status">Needs Improvement</span>
+        </div>
+
+        <div class="skill-box">
+            <h3>🧠 Data Structures</h3>
+            <p>Practice arrays, strings, sorting and searching algorithms.</p>
+            <span class="skill-status">Needs Improvement</span>
+        </div>
+
+        <div class="skill-box">
+            <h3>💬 Communication Skills</h3>
+            <p>Improve speaking, presentation and interview skills.</p>
+            <span class="skill-status">Needs Improvement</span>
+        </div>
+
+    </div>
+
+</div>
+
+<a href="/roadmap" class="skill-btn">
+    View Learning Roadmap
+</a>
+
+<a href="/dashboard" class="skill-btn">
+    Back to Dashboard
+</a>
+```
+
+\</div>
+
+{% endblock %}

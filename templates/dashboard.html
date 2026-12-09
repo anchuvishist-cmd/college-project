@@ -1,0 +1,222 @@
+
+{% extends "base.html" %}
+
+{% block title %}Student Dashboard{% endblock %}
+
+{% block content %}
+
+<style>
+.dashboard {
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard h1 {
+    color: #172554;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.welcome {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+/* Dashboard Statistics */
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    color: #475569;
+    font-size: 15px;
+}
+
+.card h2 {
+    color: #0891b2;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Feature Section */
+
+.section-heading {
+    color: #172554;
+    margin-top: 45px;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.feature-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: linear-gradient(135deg, #ffffff, #eff6ff);
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    border-color: #0891b2;
+}
+
+.feature-card h3 {
+    color: #1e3a8a;
+    font-size: 20px;
+}
+
+.feature-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #1d4ed8;
+    color: white;
+    padding: 11px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0891b2;
+}
+
+/* Responsive Design */
+
+@media(max-width: 900px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .dashboard {
+        padding: 15px;
+    }
+
+    .dashboard-cards,
+    .feature-cards {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<div class="dashboard">
+
+    <h1>Student Dashboard</h1>
+
+    <p class="welcome">
+        Welcome to AI Placement Prediction & Skill Gap Analyzer
+    </p>
+
+    <!-- Statistics Cards -->
+
+    <div class="dashboard-cards">
+
+        <div class="card">
+            <h3>Placement Probability</h3>
+            <h2>-- %</h2>
+            <p>Your predicted placement chance</p>
+        </div>
+
+        <div class="card">
+            <h3>Academic Performance</h3>
+            <h2>--</h2>
+            <p>Your academic performance score</p>
+        </div>
+
+        <div class="card">
+            <h3>Skills Completed</h3>
+            <h2>--</h2>
+            <p>Total skills learned</p>
+        </div>
+
+        <div class="card">
+            <h3>Skills To Improve</h3>
+            <h2>--</h2>
+            <p>Skills you need to improve</p>
+        </div>
+
+    </div>
+
+    <!-- Features -->
+
+    <h2 class="section-heading">Explore Features</h2>
+
+    <div class="feature-cards">
+
+        <div class="feature-card">
+            <h3>🎯 Placement Prediction</h3>
+            <p>
+                Predict your placement chances using
+                Machine Learning.
+            </p>
+            <a href="/prediction" class="btn">Predict Now</a>
+        </div>
+
+        <div class="feature-card">
+            <h3>📊 Skill Gap Analysis</h3>
+            <p>
+                Identify the skills you need to improve
+                for your career.
+            </p>
+            <a href="/skill-gap" class="btn">Analyze Skills</a>
+        </div>
+
+        <div class="feature-card">
+            <h3>📚 Learning Roadmap</h3>
+            <p>
+                Get a personalized roadmap to improve
+                your skills.
+            </p>
+            <a href="/roadmap" class="btn">View Roadmap</a>
+        </div>
+
+        <div class="feature-card">
+            <h3>👤 My Profile</h3>
+            <p>
+                View and manage your student profile.
+            </p>
+            <a href="/profile" class="btn">View Profile</a>
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
